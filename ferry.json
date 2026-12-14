@@ -1,0 +1,9 @@
+{
+  "ports": "spatie/laravel-health",
+  "parity": "partial",
+  "missing": [
+    "OptimizedAppCheck",
+    "Translations (English only)",
+    "Custom notifiable and notification classes"
+  ]
+}
